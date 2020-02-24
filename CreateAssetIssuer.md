@@ -1,0 +1,27 @@
+# CreateAssetIssuer
+## SDK Type: _Javascript/Node.js_
+**Description**
+Creates an Asset Issuer.
+---
+### Required Inputs
+* **organization_uid** ~ _This is the UID of a Organization with-in C0NTACT System's CoreAPI_
+* **issuer_name** ~ _An Asset Issuer’s name._
+* **issuer_industry** ~ _Name of the Industry the Asset Issuer is apart of._
+
+### Notes
+> Prerequisites are Listed below, if any are required.
+1. **CreateOrganization**
+
+---
+```javascript
+var ContactSDK = require('contactsdk');
+var sdk = new ContactSDK("Secret", "Key");
+var organization_uid = "";
+var issuer_name = "";
+var issuer_industry = "";
+sdk.createAssetIssuer(organization_uid, issuer_name, issuer_industry).then((data) => {
+  console.log(data);
+}).catch((err) => {
+  console.log(err);
+});
+```

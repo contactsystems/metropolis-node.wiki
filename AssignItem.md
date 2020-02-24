@@ -1,0 +1,26 @@
+# AssignItem
+## SDK Type: _Javascript/Node.js_
+**Description**
+Assigns a minted Asset to a User that has not been previously assigned.
+---
+### Required Inputs
+* **asset_uid** ~ _An Asset that has been minted from an Asset Schema, but has not been assigned to a User._
+* **recipient_uid** ~ _The User UID to receive an Asset._
+
+### Notes
+> Prerequisites are Listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+---
+```javascript
+var ContactSDK = require('contactsdk');
+var sdk = new ContactSDK("Secret", "Key");
+var asset_uid = "";
+var recipient_uid = "";
+sdk.assignItem(asset_uid, recipient_uid).then((data) => {
+  console.log(data);
+}).catch((err) => {
+  console.log(err);
+});
+```
