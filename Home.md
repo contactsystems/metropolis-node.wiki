@@ -1,4 +1,4 @@
-Welcome to the metropolis_node_sdk wiki!
+Welcome to the metropolis-node wiki!
 
 Metropolis consists of a suite of game developer tools that allows for easy integration to best suit your game and user experience.
 
