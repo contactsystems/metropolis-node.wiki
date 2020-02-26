@@ -1,13 +1,14 @@
 # LinkAssetIssuerAccountToUser
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Links an Asset Issuer's account to a C0NTACT Systems User account.
+Links an Asset Issuer's account to a User account.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _This is the UID of a Asset Issuer which can be a Game, Application or Service that interfaces with C0NTACT Systems API._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 * **user_uid** ~ _The UID of a User._
-* **game_username** ~ _This is the Username from the Asset Issuer's Database to Link to a User within C0NTACT Systems._
-* **game_uid** ~ _This is the Unique Identifier from the Asset Issuer's Database to Link a User within C0NTACT Systems._
+* **game_username** ~ _The username from an Asset Issuer's database to link to a User._
+* **game_uid** ~ _The Unique Identifier from an Asset Issuer's database to link a User._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

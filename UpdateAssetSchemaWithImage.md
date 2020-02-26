@@ -3,18 +3,19 @@
 **Description**
 Updates an existing Asset Issuer.
 ---
+
 ### Required Inputs
-* **asset_schema_uid** ~ _This is the UID of a Asset Schema that was Created by the Asset Issuer making the Request._
+* **asset_schema_uid** ~ _The UID of an Asset Schema, which is defined by the unique properties that make up a digital asset._
 * **schema_name** ~ _An Asset Schema’s name._
 * **schema_json** ~ _A JSON Schema, which is required to create an Asset Schema https://json-schema.org/_
 * **issellable** ~ _Enables minted Assets to be sold._
 * **istradable** ~ _Enables minted Assets to be traded between Users._
 * **isrevocable** ~ _Enables an Asset Issuer to remove a minted Asset from a User’s inventory._
-* **isburnable** ~ _Enables an Asset Issuer delete a minted Asset from a User’s inventory._
+* **isburnable** ~ _Enables an Asset Issuer to delete a minted Asset from a User’s inventory._
 * **isactive** ~ _Enables Asset Schemas to be minted; if “Inactive”, the developer is unable to mint new Assets._
-* **tags** ~ _List of Tags for a Associated Asset Schema Max is 5._
-* **category** ~ _Category ID for a contact systems category._
-* **image_file** ~ _Directory location of an image file._
+* **tags** ~ _List of tags for an associated Asset Schema; Max is 5._
+* **category** ~ _Category ID for a category._
+* **image_file** ~ _The directory location of an image file._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

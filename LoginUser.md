@@ -3,6 +3,7 @@
 **Description**
 Enables User log in.
 ---
+
 ### Required Inputs
 * **user_email** ~ _A User’s email address._
 * **user_password** ~ _A User’s password._

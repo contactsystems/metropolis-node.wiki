@@ -1,10 +1,11 @@
 # UnlinkAssetIssuerAccountFromUser
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Unlinks an Asset Issuer's account to a C0NTACT Systems User account.
+Unlinks an Asset Issuer's account to a User account.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _This is the UID of a Asset Issuer which can be a Game, Application or Service that interfaces with C0NTACT Systems API._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 * **user_uid** ~ _The UID of a User._
 
 ### Notes

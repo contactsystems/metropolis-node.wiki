@@ -1,12 +1,13 @@
 # CreateMarketplaceAssetQuantity
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Create's a Marketplace Asset from a Asset Schema.
+Creates an Asset from an Asset Schema.
 ---
+
 ### Required Inputs
 * **asset_schema_uid** ~ _The UID of an Asset Schema, which is defined by the unique properties that make up a digital asset._
-* **json_payload** ~ _The JSON Schema Payload, which is required to mint an Asset._
-* **quantity** ~ _This is the Quantity of the sellable amount._
+* **json_payload** ~ _The JSON schema payload, which is required to mint an Asset._
+* **quantity** ~ _The number of digital assets listed for sale._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

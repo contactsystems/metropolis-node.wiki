@@ -3,10 +3,11 @@
 **Description**
 Creates an Asset Issuer.
 ---
+
 ### Required Inputs
-* **organization_uid** ~ _This is the UID of a Organization with-in C0NTACT System's CoreAPI_
+* **organization_uid** ~ _The UID of an Organization._
 * **issuer_name** ~ _An Asset Issuer’s name._
-* **issuer_industry** ~ _Name of the Industry the Asset Issuer is apart of._
+* **issuer_industry** ~ _An Asset Issuer's industry._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

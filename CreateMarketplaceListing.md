@@ -1,12 +1,13 @@
 # CreateMarketplaceListing
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Assign's a Marketplace Asset to be Listed on the Marketplace.
+Assigns an Asset to be listed on the marketplace.
 ---
+
 ### Required Inputs
-* **user_inventory_uid** ~ __
-* **sale_price** ~ __
-* **listing_data** ~ __
+* **user_inventory_uid** ~ _The UID of an Asset in a User's inventory_
+* **sale_price** ~ _The Price set in cents (e.g., 100 = 1.00 USD)_
+* **listing_data** ~ _Used to display additional data for an Asset listed on sale._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

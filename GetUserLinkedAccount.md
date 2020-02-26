@@ -3,8 +3,9 @@
 **Description**
 Gets an Asset Issuer account for a User.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, and manages digital assets._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, & manages digital assets._
 * **user_uid** ~ _The UID of a User._
 
 ### Notes

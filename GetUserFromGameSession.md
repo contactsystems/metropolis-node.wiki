@@ -3,6 +3,7 @@
 **Description**
 Gets a User's data from a Game Session.
 ---
+
 ### Required Inputs
 * **user_session** ~ _The User Session passed from the Desktop Login App._
 

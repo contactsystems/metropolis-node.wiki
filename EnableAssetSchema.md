@@ -3,8 +3,9 @@
 **Description**
 Enables a disabled Asset Schema.
 ---
+
 ### Required Inputs
-* **asset_schema_uid** ~ _This is the UID of a Asset Schema that was Created by the Asset Issuer making the Request._
+* **asset_schema_uid** ~ _The UID of an Asset Schema, which is defined by the unique properties that make up a digital asset._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

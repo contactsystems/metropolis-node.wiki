@@ -3,9 +3,10 @@
 **Description**
 Revokes an Asset within a user's inventory.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _This is the UID of a Asset Issuer which can be a Game, Application or Service that interfaces with C0NTACT Systems API._
-* **asset_uid** ~ _This is the UID of a Asset within a User's Inventory within C0NTACT Systems._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer._
+* **asset_uid** ~ _An Asset within a User's inventory._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

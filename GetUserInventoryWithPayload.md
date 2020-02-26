@@ -1,11 +1,12 @@
 # GetUserInventoryWithPayload
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Get's a users inventory with payload data.
+Gets a User's inventory with payload data.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ __
-* **user_uid** ~ __
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, & manages digital assets._
+* **user_uid** ~ _The UID of a User._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

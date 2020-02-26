@@ -1,8 +1,9 @@
 # ListCategories
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Lists all Categories on the Contact Platform.
+Lists all categories for an Asset Schema.
 ---
+
 ### Required Inputs
 
 

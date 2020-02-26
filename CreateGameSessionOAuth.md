@@ -3,9 +3,10 @@
 **Description**
 Creates a Game Session for a User.
 ---
+
 ### Required Inputs
-* **oauth_access_token** ~ _This is a Token that is obtained via the oAuth2 Implementation in Contact Systems._
-* **asset_issuer_uid** ~ _This is the UID of a Asset Issuer which can be a Game, Application or Service that interfaces with C0NTACT Systems API._
+* **oauth_access_token** ~ _The token that is obtained via 0Auth2._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 * **user_uid** ~ _The UID of a User._
 
 ### Notes

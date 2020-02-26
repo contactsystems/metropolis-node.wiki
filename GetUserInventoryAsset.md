@@ -3,8 +3,9 @@
 **Description**
 Gets Asset data for an Asset within a User’s inventory.
 ---
+
 ### Required Inputs
-* **asset_uid** ~ _This is a Asset within a User's Inventory._
+* **asset_uid** ~ _An Asset within a User's inventory._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

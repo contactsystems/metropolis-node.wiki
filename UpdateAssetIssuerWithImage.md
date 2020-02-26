@@ -3,11 +3,12 @@
 **Description**
 Updates an Asset Issuer with an image.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _This is the UID of a Asset Issuer which can be a Game, Application or Service that interfaces with C0NTACT Systems API._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 * **issuer_name** ~ _An Asset Issuer’s name._
-* **issuer_industry** ~ _Name of the Industry the Asset Issuer is apart of._
-* **image_file** ~ _Directory location of an image file._
+* **issuer_industry** ~ _An Asset Issuer's industry._
+* **image_file** ~ _The directory location of an image file._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

@@ -3,6 +3,7 @@
 **Description**
 Assigns a minted Asset to a User that has not been previously assigned.
 ---
+
 ### Required Inputs
 * **asset_uid** ~ _An Asset that has been minted from an Asset Schema, but has not been assigned to a User._
 * **recipient_uid** ~ _The User UID to receive an Asset._

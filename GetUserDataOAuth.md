@@ -1,10 +1,11 @@
 # GetUserDataOAuth
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Gets user's base data based on OAuth
+Gets a User's OAuth data.
 ---
+
 ### Required Inputs
-* **oauth_access_token** ~ _This is a Token that is obtained via the oAuth2 Implementation in Contact Systems._
+* **oauth_access_token** ~ _The token that is obtained via 0Auth2._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

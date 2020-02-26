@@ -3,9 +3,10 @@
 **Description**
 Activates keys for a User.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, and manages digital assets._
-* **invite_key** ~ _The Invite Key sent to the User's email (or given to a user)._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, & manages digital assets._
+* **invite_key** ~ _The invite key sent to a User._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

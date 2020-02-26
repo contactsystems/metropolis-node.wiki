@@ -3,10 +3,11 @@
 **Description**
 Enables an Asset Issuer to mint an Asset Schema into an Asset & then assign it to a User's inventory.
 ---
+
 ### Required Inputs
 * **asset_schema_uid** ~ _The UID of an Asset Schema, which is defined by the unique properties that make up a digital asset._
 * **user_uid** ~ _The UID of a User._
-* **json_payload** ~ _The JSON Schema Payload, which is required to mint an Asset._
+* **json_payload** ~ _The JSON schema payload, which is required to mint an Asset._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

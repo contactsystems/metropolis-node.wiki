@@ -3,6 +3,7 @@
 **Description**
 Gets a designated Asset Schema created by an Asset Issuer.
 ---
+
 ### Required Inputs
 * **asset_schema_uid** ~ _The UID of an Asset Schema, which is defined by the unique properties that make up a digital asset._
 

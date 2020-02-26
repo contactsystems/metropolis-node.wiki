@@ -3,6 +3,7 @@
 **Description**
 Ends a Game Session for a User.
 ---
+
 ### Required Inputs
 * **user_uid** ~ _The UID of a User._
 

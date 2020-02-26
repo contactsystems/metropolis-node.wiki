@@ -3,8 +3,9 @@
 **Description**
 Enables a disabled Asset Issuer.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _This is the UID of a Asset Issuer which can be a Game, Application or Service that interfaces with C0NTACT Systems API._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

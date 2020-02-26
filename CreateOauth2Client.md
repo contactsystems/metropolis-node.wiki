@@ -1,12 +1,13 @@
 # CreateOauth2Client
 ## SDK Type: _Javascript/Node.js_
 **Description**
-Allows a Developer to create a oAuth 2 Client.
+Allows a Developer to create a OAuth 2 Client.
 ---
+
 ### Required Inputs
-* **domain** ~ _This is the Domain URL for the Redirection System._
-* **description** ~ _This allows you to Set what this oAuth 2 Client is for._
-* **asset_issuer_uid** ~ _This is the UID of a Asset Issuer which can be a Game, Application or Service that interfaces with C0NTACT Systems API._
+* **domain** ~ _The domain URL for the redirection system._
+* **description** ~ _Identifies the use of the OAuth2 Client._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

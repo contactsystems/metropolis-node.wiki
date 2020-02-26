@@ -3,9 +3,10 @@
 **Description**
 Locks a User's inventory during a Game Session if the Game Session is unlocked.
 ---
+
 ### Required Inputs
-* **oauth_access_token** ~ _This is a Token that is obtained via the oAuth2 Implementation in Contact Systems._
-* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, and manages digital assets._
+* **oauth_access_token** ~ _The token that is obtained via 0Auth2._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, & manages digital assets._
 * **user_uid** ~ _The UID of a User._
 
 ### Notes

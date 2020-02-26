@@ -1,11 +1,12 @@
 # UpdateInventoryAsset
 ## SDK Type: _Javascript/Node.js_
 **Description**
-This allows an Asset Issuer to Update an Asset within a User's inventory.
+Allows an Asset Issuer to update an Asset within a User's inventory.
 ---
+
 ### Required Inputs
-* **inventory_uid** ~ _The UID of an Inventory Asset stored on a User's Account._
-* **json_payload** ~ _The JSON Schema Payload, which is required to mint an Asset._
+* **inventory_uid** ~ _The UID of an Asset stored on a User's account._
+* **json_payload** ~ _The JSON schema payload, which is required to mint an Asset._
 
 ### Notes
 > Prerequisites are listed below, if any are required.

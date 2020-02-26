@@ -3,8 +3,9 @@
 **Description**
 Links ownership of an existing User to an Asset Issuer.
 ---
+
 ### Required Inputs
-* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, and manages digital assets._
+* **asset_issuer_uid** ~ _The UID of an Asset Issuer, which is defined as an entity that creates, issues, & manages digital assets._
 * **user_uid** ~ _The UID of a User._
 * **game_username** ~ _The username from an Asset Issuer's database to link to a User._
 * **game_uid** ~ _The Unique Identifier from an Asset Issuer's database to link a User._
