@@ -7,7 +7,7 @@ Gets a User's data from a Game Session.
 * **user_session** ~ _The User Session passed from the Desktop Login App._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **CreateGameSession**

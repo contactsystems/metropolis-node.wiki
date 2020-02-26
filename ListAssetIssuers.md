@@ -7,7 +7,7 @@ Lists all Asset Issuers for a Organization
 * **organization_uid** ~ _This is the UID of a Organization with-in C0NTACT System's CoreAPI_
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

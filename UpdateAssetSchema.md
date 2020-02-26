@@ -16,7 +16,7 @@ Updates an existing Asset Issuer.
 * **category** ~ _Category ID for a contact systems category._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **CreateAssetSchema**

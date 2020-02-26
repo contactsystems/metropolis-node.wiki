@@ -8,7 +8,7 @@ Activates keys for a User.
 * **invite_key** ~ _The Invite Key sent to the User's email (or given to a user)._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

@@ -17,7 +17,7 @@ Updates an existing Asset Issuer.
 * **image_file** ~ _Directory location of an image file._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **CreateAssetSchema**

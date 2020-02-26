@@ -10,7 +10,7 @@ Updates an Asset Issuer with an image.
 * **image_file** ~ _Directory location of an image file._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

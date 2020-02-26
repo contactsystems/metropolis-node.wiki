@@ -8,7 +8,7 @@ Get's a users inventory with payload data.
 * **user_uid** ~ __
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

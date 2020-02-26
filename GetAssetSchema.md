@@ -7,7 +7,7 @@ Gets a designated Asset Schema created by an Asset Issuer.
 * **asset_schema_uid** ~ _The UID of an Asset Schema, which is defined by the unique properties that make up a digital asset._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **CreateAssetSchema**

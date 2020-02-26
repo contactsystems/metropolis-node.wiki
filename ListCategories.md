@@ -7,7 +7,7 @@ Lists all Categories on the Contact Platform.
 
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **None**
 
 ---

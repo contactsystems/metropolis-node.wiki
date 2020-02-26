@@ -10,7 +10,7 @@ Invites a User from an Asset Issuer's User System into the C0NTACT System’s Us
 * **game_email** ~ _This is the Email address of the User._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

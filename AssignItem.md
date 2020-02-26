@@ -8,7 +8,7 @@ Assigns a minted Asset to a User that has not been previously assigned.
 * **recipient_uid** ~ _The User UID to receive an Asset._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

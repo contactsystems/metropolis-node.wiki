@@ -9,7 +9,7 @@ Assign's a Marketplace Asset to be Listed on the Marketplace.
 * **listing_data** ~ __
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **CreateAssetSchema**

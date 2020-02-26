@@ -10,7 +10,7 @@ Links an Asset Issuer's account to a C0NTACT Systems User account.
 * **game_uid** ~ _This is the Unique Identifier from the Asset Issuer's Database to Link a User within C0NTACT Systems._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

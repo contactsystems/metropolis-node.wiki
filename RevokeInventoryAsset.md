@@ -8,7 +8,7 @@ Revokes an Asset within a user's inventory.
 * **asset_uid** ~ _This is the UID of a Asset within a User's Inventory within C0NTACT Systems._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **LinkAssetIssuerAccountToUser**

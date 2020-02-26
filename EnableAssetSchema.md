@@ -7,7 +7,7 @@ Enables a disabled Asset Schema.
 * **asset_schema_uid** ~ _This is the UID of a Asset Schema that was Created by the Asset Issuer making the Request._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **CreateAssetSchema**

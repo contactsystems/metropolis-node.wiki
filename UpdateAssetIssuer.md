@@ -9,7 +9,7 @@ Updates an Asset Issuer.
 * **issuer_industry** ~ _Name of the Industry the Asset Issuer is apart of._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

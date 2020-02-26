@@ -7,7 +7,7 @@ Uses an Asset within a User's inventory.
 * **asset_uid** ~ _This is a Asset within a User's Inventory._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **LinkAssetIssuerAccountToUser**

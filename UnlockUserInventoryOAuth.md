@@ -9,7 +9,7 @@ Unlocks a User's inventory during a Game Session if the Game Session is locked.
 * **user_uid** ~ _The UID of a User._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 3. **GrantUserOwnership**

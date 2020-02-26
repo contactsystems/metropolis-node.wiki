@@ -10,7 +10,7 @@ Invites Users to join C0NTACT Systems.
 * **game_uid** ~ _The Unique Identifier from an Asset Issuer's database to link a User._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 

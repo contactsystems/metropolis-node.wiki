@@ -7,7 +7,7 @@ Gets user's base data based on OAuth
 * **oauth_access_token** ~ _This is a Token that is obtained via the oAuth2 Implementation in Contact Systems._
 
 ### Notes
-> Prerequisites are Listed below, if any are required.
+> Prerequisites are listed below, if any are required.
 1. **CreateOrganization**
 2. **CreateAssetIssuer**
 
