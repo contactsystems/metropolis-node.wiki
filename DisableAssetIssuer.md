@@ -13,8 +13,8 @@ Disables a Enabled Asset Issuer
 
 ---
 ```javascript
-var ContactSDK = require('contactsdk');
-var sdk = new ContactSDK("Secret", "Key");
+var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
+var contact = require('metropolis-node'), sdk = new contact(access, secret);
 var asset_issuer_uid = "";
 sdk.disableAssetIssuer(asset_issuer_uid).then((data) => {
   console.log(data);

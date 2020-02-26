@@ -15,8 +15,8 @@ Unlinks an Asset Issuer's account to a C0NTACT Systems User account.
 
 ---
 ```javascript
-var ContactSDK = require('contactsdk');
-var sdk = new ContactSDK("Secret", "Key");
+var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
+var contact = require('metropolis-node'), sdk = new contact(access, secret);
 var asset_issuer_uid = "";
 var user_uid = "";
 sdk.unlinkAssetIssuerAccountFromUser(asset_issuer_uid, user_uid).then((data) => {

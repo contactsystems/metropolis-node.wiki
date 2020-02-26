@@ -17,8 +17,8 @@ Revokes an Asset within a user's inventory.
 
 ---
 ```javascript
-var ContactSDK = require('contactsdk');
-var sdk = new ContactSDK("Secret", "Key");
+var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
+var contact = require('metropolis-node'), sdk = new contact(access, secret);
 var asset_issuer_uid = "";
 var asset_uid = "";
 sdk.revokeInventoryAsset(asset_issuer_uid, asset_uid).then((data) => {

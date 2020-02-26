@@ -16,8 +16,8 @@ Enables an Asset Issuer to mint an Asset Schema into an Asset & then assign it t
 
 ---
 ```javascript
-var ContactSDK = require('contactsdk');
-var sdk = new ContactSDK("Secret", "Key");
+var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
+var contact = require('metropolis-node'), sdk = new contact(access, secret);
 var asset_schema_uid = "";
 var user_uid = "";
 var json_payload = "";
