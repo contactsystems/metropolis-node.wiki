@@ -9,3 +9,5 @@ Metropolis consists of a suite of game developer tools that allows for easy inte
 **README:** https://github.com/contactsystems/metropolis-node/blob/master/README.md
 
 **Guides:** https://github.com/contactsystems/metropolis-node/wiki
+
+**PDF:** https://github.com/contactsystems/metropolis-node/blob/master/files/node.master.pdf
