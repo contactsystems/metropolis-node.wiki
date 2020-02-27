@@ -17,12 +17,6 @@ Updates an existing Asset Issuer.
 * **category** ~ _Category ID for a category._
 * **image_file** ~ _The directory location of an image file._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateAssetSchema**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -44,3 +38,16 @@ sdk.updateAssetSchemaWithImage(asset_schema_uid, schema_name, schema_json, issel
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateAssetSchema**
+
+

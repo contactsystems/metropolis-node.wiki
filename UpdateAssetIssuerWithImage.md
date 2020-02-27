@@ -10,11 +10,6 @@ Updates an Asset Issuer with an image.
 * **issuer_industry** ~ _An Asset Issuer's industry._
 * **image_file** ~ _The directory location of an image file._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -29,3 +24,15 @@ sdk.updateAssetIssuerWithImage(asset_issuer_uid, issuer_name, issuer_industry, i
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+

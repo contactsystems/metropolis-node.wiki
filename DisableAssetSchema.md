@@ -7,12 +7,6 @@ Disables an enabled Asset Schema.
 ### Required Inputs
 * **asset_schema_uid** ~ _The UID of an Asset Schema, which is defined by the unique properties that make up a digital asset._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateAssetSchema**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -24,3 +18,16 @@ sdk.disableAssetSchema(asset_schema_uid).then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateAssetSchema**
+
+

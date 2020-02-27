@@ -17,11 +17,6 @@ Creates an Asset Schema.
 * **category** ~ _Category ID for a category._
 * **image_file** ~ _The directory location of an image file._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -43,3 +38,15 @@ sdk.createAssetSchemaWithImage(schema_name, schema_json, asset_issuer_uid, isact
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+

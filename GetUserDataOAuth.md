@@ -7,11 +7,6 @@ Gets a User's OAuth data.
 ### Required Inputs
 * **oauth_access_token** ~ _The token that is obtained via 0Auth2._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -23,3 +18,15 @@ sdk.getUserDataOAuth(oauth_access_token).then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+

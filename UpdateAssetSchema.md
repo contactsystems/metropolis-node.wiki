@@ -16,12 +16,6 @@ Updates an existing Asset Issuer.
 * **tags** ~ _List of tags for an associated Asset Schema; Max is 5._
 * **category** ~ _Category ID for a category._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateAssetSchema**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -42,3 +36,16 @@ sdk.updateAssetSchema(asset_schema_uid, schema_name, schema_json, issellable, is
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateAssetSchema**
+
+

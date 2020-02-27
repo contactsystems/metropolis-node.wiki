@@ -10,11 +10,6 @@ Invites a User from an Asset Issuer's User System into the C0NTACT System’s Us
 * **game_uid** ~ _The Unique Identifier from an Asset Issuer's database to link a User._
 * **game_email** ~ _The email address of a User._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -29,3 +24,15 @@ sdk.inviteUserFromAssetIssuer(asset_issuer_uid, game_username, game_uid, game_em
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+

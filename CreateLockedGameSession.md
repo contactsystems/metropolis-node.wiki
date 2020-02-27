@@ -8,12 +8,6 @@ Creates a Game Session with the inventory locked by an Asset Issuer for a User.
 * **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 * **user_uid** ~ _The UID of a User._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **LinkAssetIssuerAccountToUser**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -26,3 +20,16 @@ sdk.createLockedGameSession(asset_issuer_uid, user_uid).then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **LinkAssetIssuerAccountToUser**
+
+

@@ -7,10 +7,6 @@ Lists all categories for an Asset Schema.
 ### Required Inputs
 
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **None**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -22,3 +18,14 @@ sdk.listCategories().then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **None**
+
+

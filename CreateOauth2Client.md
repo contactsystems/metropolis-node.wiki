@@ -9,11 +9,6 @@ Allows a Developer to create a OAuth 2 Client.
 * **description** ~ _Identifies the use of the OAuth2 Client._
 * **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -27,3 +22,15 @@ sdk.createOauth2Client(domain, description, asset_issuer_uid).then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+

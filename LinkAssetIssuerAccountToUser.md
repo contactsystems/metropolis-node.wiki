@@ -10,11 +10,6 @@ Links an Asset Issuer's account to a User account.
 * **game_username** ~ _The username from an Asset Issuer's database to link to a User._
 * **game_uid** ~ _The Unique Identifier from an Asset Issuer's database to link a User._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -29,3 +24,15 @@ sdk.linkAssetIssuerAccountToUser(asset_issuer_uid, user_uid, game_username, game
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+

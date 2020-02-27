@@ -9,11 +9,6 @@ Updates an Asset Issuer.
 * **issuer_name** ~ _An Asset Issuer’s name._
 * **issuer_industry** ~ _An Asset Issuer's industry._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -27,3 +22,15 @@ sdk.updateAssetIssuer(asset_issuer_uid, issuer_name, issuer_industry).then((data
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+
+

@@ -9,13 +9,6 @@ Assigns an Asset to be listed on the marketplace.
 * **sale_price** ~ _The Price set in cents (e.g., 100 = 1.00 USD)_
 * **listing_data** ~ _Used to display additional data for an Asset listed on sale._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateAssetSchema**
-4. **CreateMarketplaceAssetQuantity**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -29,3 +22,17 @@ sdk.createMarketplaceListing(user_inventory_uid, sale_price, listing_data).then(
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateAssetSchema**
+4. **CreateMarketplaceAssetQuantity**
+
+

@@ -10,12 +10,6 @@ Creates an Asset from an Asset Schema.
 * **image_file** ~ _The directory location of an image file._
 * **quantity** ~ _The number of digital assets listed for sale._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateAssetSchema**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -30,3 +24,16 @@ sdk.createMarketplaceAssetQuantitydWithImage(asset_schema_uid, json_payload, ima
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateAssetSchema**
+
+

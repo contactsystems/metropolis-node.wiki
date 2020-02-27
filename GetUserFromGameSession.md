@@ -7,12 +7,6 @@ Gets a User's data from a Game Session.
 ### Required Inputs
 * **user_session** ~ _The User Session passed from the Desktop Login App._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateGameSession**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -24,3 +18,16 @@ sdk.getUserFromGameSession(user_session).then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateGameSession**
+
+

@@ -8,12 +8,6 @@ Ends a Game Session for a User.
 * **oauth_access_token** ~ _The token that is obtained via 0Auth2._
 * **user_uid** ~ _The UID of a User._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateGameSession**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -26,3 +20,16 @@ sdk.endGameSessionOAuth(oauth_access_token, user_uid).then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateGameSession**
+
+

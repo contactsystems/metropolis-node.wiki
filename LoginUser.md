@@ -20,3 +20,5 @@ sdk.loginUser(user_email, user_password).then((data) => {
   console.log(err);
 });
 ```
+---
+

@@ -7,12 +7,6 @@ Gets all Asset Schemas created by an Asset Issuer.
 ### Required Inputs
 * **asset_issuer_uid** ~ _The UID of an Asset Issuer._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateAssetSchema**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -24,3 +18,16 @@ sdk.getAllAssetSchemas(asset_issuer_uid).then((data) => {
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateAssetSchema**
+
+

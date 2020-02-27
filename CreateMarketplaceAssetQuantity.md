@@ -9,12 +9,6 @@ Creates an Asset from an Asset Schema.
 * **json_payload** ~ _The JSON schema payload, which is required to mint an Asset._
 * **quantity** ~ _The number of digital assets listed for sale._
 
-### Notes
-> Prerequisites are listed below, if any are required.
-1. **CreateOrganization**
-2. **CreateAssetIssuer**
-3. **CreateAssetSchema**
-
 ---
 ```javascript
 var access = "00000000-0000-0000-0000-000000000000", secret = "00000000-0000-0000-0000-000000000000";
@@ -28,3 +22,16 @@ sdk.createMarketplaceAssetQuantity(asset_schema_uid, json_payload, quantity).the
   console.log(err);
 });
 ```
+---
+
+### Notes
+
+
+
+
+> Prerequisites are listed below, if any are required.
+1. **CreateOrganization**
+2. **CreateAssetIssuer**
+3. **CreateAssetSchema**
+
+
